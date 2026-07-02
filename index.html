@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shadows of Blackwood</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#000;
+    color:#fff;
+    overflow-x:hidden;
+}
+
+.hero{
+    height:100vh;
+    background:url("https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1600&q=80") center/cover;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+}
+
+.overlay{
+    background:rgba(0,0,0,.65);
+    width:100%;
+    height:100%;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.content h1{
+    font-size:70px;
+    color:#ff0000;
+    text-shadow:0 0 20px red;
+}
+
+.content p{
+    margin:20px;
+    font-size:22px;
+}
+
+button{
+    padding:15px 35px;
+    background:#900;
+    color:#fff;
+    border:none;
+    cursor:pointer;
+    font-size:18px;
+    border-radius:5px;
+    transition:.3s;
+}
+
+button:hover{
+    background:red;
+    box-shadow:0 0 20px red;
+}
+
+section{
+    padding:70px 10%;
+}
+
+h2{
+    color:#ff2222;
+    margin-bottom:20px;
+}
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:20px;
+}
+
+.card{
+    background:#111;
+    padding:20px;
+    border:1px solid #444;
+    transition:.4s;
+}
+
+.card:hover{
+    transform:scale(1.05);
+    border-color:red;
+    box-shadow:0 0 20px red;
+}
+
+footer{
+    text-align:center;
+    padding:20px;
+    background:#111;
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="hero">
+<div class="overlay">
+<div class="content">
+<h1>SHADOWS OF BLACKWOOD</h1>
+<p>Every Choice Has A Price...</p>
+
+<button onclick="playGame()">Play Now</button>
+
+</div>
+</div>
+</div>
+
+<section>
+
+<h2>Story</h2>
+
+<p>
+Your car breaks down in an abandoned village.
+Every step you take reveals another terrifying secret.
+Can you survive until sunrise?
+</p>
+
+</section>
+
+<section>
+
+<h2>Characters</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>Ethan</h3>
+<p>The last survivor.</p>
+</div>
+
+<div class="card">
+<h3>Mia</h3>
+<p>The mysterious girl.</p>
+</div>
+
+<div class="card">
+<h3>The Watcher</h3>
+<p>No one has seen its true face.</p>
+</div>
+
+<div class="card">
+<h3>Old Keeper</h3>
+<p>Knows the truth about Blackwood.</p>
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<h2>Game Features</h2>
+
+<ul>
+<li>Multiple Endings</li>
+<li>Choice Based Story</li>
+<li>Horror Atmosphere</li>
+<li>Puzzles</li>
+<li>Jump Scares</li>
+<li>Dark Forest Exploration</li>
+</ul>
+
+</section>
+
+<footer>
+
+<p>© 2026 Shadows of Blackwood</p>
+
+</footer>
+
+<script>
+
+function playGame(){
+
+alert("The darkness is waiting for you...");
+
+}
+
+setInterval(function(){
+
+document.body.style.backgroundColor =
+document.body.style.backgroundColor=="black" ? "#111" : "black";
+
+},5000);
+
+</script>
+
+</body>
+</html>
